@@ -1,0 +1,32 @@
+﻿Location: C:\Users\Katenya the Great\AndroidStudioProjects\NoteGen
+Listing root files:
+.gradle
+.idea
+app
+gradle
+.gitignore
+ARCHITECTURE_COMPLIANCE.md
+build.gradle.kts
+build_output.txt
+BUILD_SUMMARY.md
+FINAL_STATUS_REPORT.md
+FINAL_SUMMARY.md
+gradle.properties
+gradlew
+gradlew.bat
+local.properties
+PHASE_1_SETUP.md
+PHASE_2_DATABASE.md
+PHASE_3_SECURITY.md
+PHASE_4_UI.md
+PRODUCTION_VERIFICATION.md
+PROJECT_INDEX.md
+QUICK_START.md
+README_MASTER.md
+SESSION_SUMMARY.md
+settings.gradle.kts
+
+JAVA_HOME=C:\Program Files\Java\jdk-21
+ANDROID_HOME=
+ANDROID_SDK_ROOT=
+Path contains adb: no
